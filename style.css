@@ -1,41 +1,67 @@
 body {
     display: flexbox;
-    margin: 40px;
-    background-color:rgb(255, 254, 250);
+    margin: 10px;
+    background-color:rgb(35, 22, 56);
 }
 h1 {
-    color: hwb(20 36% 40%);
+    color: hwb(243 38% 17%);
     text-align: center;
     font-style: italic;
     font-size: 50px;
+    margin: 0;
+}
+
+h2 {
+    color: rgb(240, 255, 191);
+    font-family: cursive;
+    font-size: medium;
+    text-align: center;
+    margin: 0;
 }
 
 .navbar {
-    background-color: rgb(255, 252, 225);
+    background-color: rgb(255, 243, 136);
     text-align: center;
     padding: 10px;
+    margin: 0;
+    border-radius: 10px;
 }
 
 .navbar a {
     color: rgb(136, 119, 57);
     text-decoration: none;
     padding: 30px;
-    display: flexbox;
+    display: fle;
     text-align: center;
 }
 
 .navbar a:hover {
-    color: rgb(241, 177, 92);
+    color: rgb(142, 29, 144);
     padding: 10px;
 }
 
+section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
 .service {
-    background-color: antiquewhite;
-    width: 50%;
-    margin: 50px;
-    height: 50px;
+    display: flex;
+    justify-content:center;
+    align-items: baseline;
+    border: 3px solid antiquewhite;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    margin: 20px;
+    width: 250px;
+    height: 300px;
+    font-family:cursive;
+    padding: 20px;
+    font-size: large;
+    text-align: center;
 }
 
 .service:hover {
-    color: aqua;
+    color: hwb(20 36% 40%);
 }
