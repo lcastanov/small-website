@@ -15,6 +15,16 @@ h1 {
     padding: 20px;
 }
 
+section h2 {
+    color: rgb(240, 255, 191);
+    background-color: rgb(48, 21, 69);
+    font-family: cursive;
+    font-size: medium;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
 /* Navigation Bar */
 .navbar {
     background-color: rgb(48, 21, 69);
@@ -43,7 +53,7 @@ section {
 
 .home {
     display: flex;
-    width: 2000px;
+    width: 650px;
     height: 450px;
     align-items: center;
     background-image: url(images/moonstages.jpg);
@@ -51,16 +61,18 @@ section {
     background-position: center;
 }
 
-h2 {
+section p {
     display: flex;
     color: aliceblue;
-    width: 800px;
-    font-family: cursive;
+    width: 600px;
+    font-family: sans-serif;
     text-align: center;
+    align-items: center;
     font-size:large;
     justify-content: center;
 
 }
+
 
 section {
     display: flex;
