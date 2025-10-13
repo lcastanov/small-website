@@ -1,34 +1,31 @@
 body {
     display: flexbox;
-    margin: 10px;
-    background-color:rgb(35, 22, 56);
+    margin: 0;
+    background-color:rgb(14, 14, 11);
 }
+
+/* Heading */
 h1 {
-    color: hwb(243 38% 17%);
+    color: hwb(48 45% 10%);
+    background-color:  rgb(48, 21, 69);
     text-align: center;
     font-style: italic;
     font-size: 50px;
     margin: 0;
+    padding: 20px;
 }
 
-h2 {
-    color: rgb(240, 255, 191);
-    font-family: cursive;
-    font-size: medium;
-    text-align: center;
-    margin: 0;
-}
-
+/* Navigation Bar */
 .navbar {
-    background-color: rgb(255, 243, 136);
+    background-color: rgb(48, 21, 69);
     text-align: center;
     padding: 10px;
     margin: 0;
-    border-radius: 10px;
+    font-family:sans-serif;
 }
 
 .navbar a {
-    color: rgb(136, 119, 57);
+    color: rgb(255, 255, 255);
     text-decoration: none;
     padding: 30px;
     display: fle;
@@ -36,8 +33,33 @@ h2 {
 }
 
 .navbar a:hover {
-    color: rgb(142, 29, 144);
+    color: hwb(48 45% 10%);
     padding: 10px;
+}
+
+section {
+    padding: 30px;
+}
+
+.home {
+    display: flex;
+    width: 2000px;
+    height: 450px;
+    align-items: center;
+    background-image: url(images/moonstages.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+h2 {
+    display: flex;
+    color: aliceblue;
+    width: 800px;
+    font-family: cursive;
+    text-align: center;
+    font-size:large;
+    justify-content: center;
+
 }
 
 section {
