@@ -1,9 +1,13 @@
 // Coding Challenge 7a
 
-const inputCTA = document.getElementById('inputCTa');
-const buttonCTA = document.getElementById('buttonCTA');
-const headlineCTA = document.getElementById('.updateCTA h2');
+document.addEventListener('DOMContentLoaded', () => {
+    const inputCTA = document.getElementById('inputCTA');
+    const buttonCTA = document.getElementById('buttonCTA');
+    const headlineCTA = document.querySelector('.updateCTA h2');
 
-buttonCTA.addEventListener('Click', () => {
-    const newHeadline = inputCTA.value.trim ;
+    buttonCTA.addEventListener('click', (event) => {
+        event.preventDefault();
+    const newHeadline = inputCTA.value.trim();
+    headlineCTA.textContent = newHeadline;
 });
+})
