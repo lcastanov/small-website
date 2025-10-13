@@ -1,10 +1,41 @@
+body {
+    display: flexbox;
+    margin: 40px;
+    background-color:rgb(255, 254, 250);
+}
 h1 {
     color: hwb(20 36% 40%);
     text-align: center;
     font-style: italic;
+    font-size: 50px;
 }
 
 .navbar {
-    background-color: rgb(245, 237, 144);
-    padding: ;
+    background-color: rgb(255, 252, 225);
+    text-align: center;
+    padding: 10px;
+}
+
+.navbar a {
+    color: rgb(136, 119, 57);
+    text-decoration: none;
+    padding: 30px;
+    display: flexbox;
+    text-align: center;
+}
+
+.navbar a:hover {
+    color: rgb(241, 177, 92);
+    padding: 10px;
+}
+
+.service {
+    background-color: antiquewhite;
+    width: 50%;
+    margin: 50px;
+    height: 50px;
+}
+
+.service:hover {
+    color: aqua;
 }
